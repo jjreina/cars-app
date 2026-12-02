@@ -1,0 +1,74 @@
+{
+  "cars": [
+    {
+      "id": "1",
+      "make": "Toyota",
+      "model": "Corolla",
+      "year": 2024,
+      "price": 26500
+    },
+    {
+      "id": "2",
+      "make": "Toyota",
+      "model": "Yaris",
+      "year": 2025,
+      "price": 22000
+    },
+    {
+      "id": "3",
+      "make": "BMW",
+      "model": "X3",
+      "year": 2024,
+      "price": 58000
+    },
+    {
+      "id": "4",
+      "make": "BMW",
+      "model": "Series 3",
+      "year": 2025,
+      "price": 46000
+    },
+    {
+      "id": "5",
+      "make": "Audi",
+      "model": "A3",
+      "year": 2024,
+      "price": 32500
+    },
+    {
+      "id": "6",
+      "make": "Audi",
+      "model": "Q5",
+      "year": 2025,
+      "price": 55000
+    },
+    {
+      "id": "7",
+      "make": "Ford",
+      "model": "Focus",
+      "year": 2023,
+      "price": 24500
+    },
+    {
+      "id": "8",
+      "make": "Ford",
+      "model": "Puma",
+      "year": 2025,
+      "price": 28000
+    },
+    {
+      "id": "9",
+      "make": "Seat",
+      "model": "Ibiza",
+      "year": 2024,
+      "price": 18500
+    },
+    {
+      "id": "10",
+      "make": "Seat",
+      "model": "Leon",
+      "year": 2025,
+      "price": 27000
+    }
+  ]
+}
